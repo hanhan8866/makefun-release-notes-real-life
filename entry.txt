@@ -1,0 +1,1 @@
+v2.0.1 — Fixed: alarm now snoozes itself. Known issue: the 3 a.m. wake-up is still in production, and the chair has officially become a wardrobe.
