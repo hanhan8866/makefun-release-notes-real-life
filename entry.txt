@@ -1,1 +1,1 @@
-v2.0.1 — Fixed: alarm now snoozes itself. Known issue: the 3 a.m. wake-up is still in production, and the chair has officially become a wardrobe.
+v2.1.0: Fixed the fridge light staying on. Breaking change: leftovers now expire faster. Known issue: Mondays have no snooze button. Update at your own risk.
